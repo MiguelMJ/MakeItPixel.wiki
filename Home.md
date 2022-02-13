@@ -10,4 +10,4 @@ Make It Pixel is a programming language to process images to look like pixel art
 
 Contents of this wiki:
 
-- [Introduction to MIP](Introduction.md)
+- [Introduction](Introduction)
