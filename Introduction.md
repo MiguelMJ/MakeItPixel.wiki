@@ -1,1 +1,0 @@
-<img src="https://raw.githubusercontent.com/MiguelMJ/MakeItPixel/main/doc/logo.png" height="20px"> is a scripting language for image processing, oriented to the production of images similar to pixel art. It can operate in two modes: Batch mode or interactive mode.
