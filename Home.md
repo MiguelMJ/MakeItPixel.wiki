@@ -5,13 +5,18 @@
 
 ***
 
+## Welcome
+
+In this wiki you will find a detailed explanation on the behaviour of MakeItPixel and how to configure it. Although each section is relatively independent from the others, the recommended read order is:
+1. [Scaling](Scaling)
+2. [Palettes](Palettes)
+3. [Quantization](Scaling)
+
 ## Dependencies
 
 - [SFML v2.5.1](https://www.sfml-dev.org/index.php) ([release](https://github.com/SFML/SFML/releases/tag/2.5.1))
 
 ## Build
-
-If you have the dependencies installed and a C++ compiler, you can simply run:
 
 ```shell
 g++ src/* -Iinclude -lsfml-graphics -o makeitpixel
