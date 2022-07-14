@@ -1,6 +1,6 @@
 Palettes are discrete sets of colors used for color quantization.
 
-Table of contents
+<strong>Table of contents</strong>
 
 <!-- TOC -->
 
