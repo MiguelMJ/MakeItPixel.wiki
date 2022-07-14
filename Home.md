@@ -6,6 +6,9 @@
 
 In this wiki you will find the complete guide to use **MakeItPixel**.
 
+- [Process](Process) (the detailed explanation of the MakeItPixel algorithm).
+- [Palettes](Palettes) (the complete explanation on how to use palettes with MakeItPixel).
+
 <strong>Table of contents</strong>
 
 - [Dependencies](#dependencies)
@@ -51,10 +54,6 @@ There are two levels of configuration:
 2. CLI configuration. Overwrites file configuration and default options.
 
 The configuration is specified in JSON format. Configuration parameters will be explained in detail below.
-
-To better understand how to configure MakeItPixel, don't forget to read:
-- [Process](Process) (the detailed explanation of the MakeItPixel algorithm).
-- [Palettes](Palettes) (the complete explanation on how to use palettes with MakeItPixel).
 
 #### Scaling
 
