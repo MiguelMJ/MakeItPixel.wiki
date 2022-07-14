@@ -1,6 +1,6 @@
 
 
-<p align="center"><img height="64px" src="doc/logo.png"><br><strong>Make images look like pixel art</strong></p>
+<p align="center"><img height="64px" src="https://github.com/MiguelMJ/MakeItPixel/raw/main/doc/logo.png"><br><strong>Make images look like pixel art</strong></p>
 
 <p align="center"><img src="https://img.shields.io/badge/C++-11-00599C?style=flat-square&logo=c%2B%2B"> <img src="https://img.shields.io/badge/SFML-v2.5.1-8CC445?logo=SFML&style=flat-square"> <img src="https://img.shields.io/badge/version-v0.1-informational?style=flat-square"/> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-informational?style=flat-square"/></a><a href="https://github.com/MiguelMJ/MakeItPixel/wiki"><img src="https://img.shields.io/badge/code-documented-success?style=flat-square"></a></p>
 
