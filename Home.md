@@ -26,8 +26,6 @@ In this wiki you will find the complete guide to use **MakeItPixel**.
 
 ## Build
 
-If you have the dependencies installed and a C++ compiler, you can simply run:
-
 ```shell
 g++ src/* -Iinclude -lsfml-graphics -o makeitpixel
 ```
