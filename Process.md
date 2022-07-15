@@ -10,6 +10,7 @@
   - [Dithering](#dithering)
     - [Error propagation](#error-propagation)
     - [Ordered dithering](#ordered-dithering)
+- [Examples](#examples)
 
 <!-- /TOC -->
 
@@ -88,3 +89,7 @@ There are several matrices to use in the **`dithering.matrix`** parameter:`"Hori
 |:-:|:-:|:-:|
 | ![](img/quant_examples/Horizontal22.png) | ![](img/quant_examples/Vertical22.png) | ![](img/quant_examples/Bayes22.png) |
 | ![](img/quant_examples/Horizontal21.png) | ![](img/quant_examples/Vertical21.png) | ![](img/quant_examples/Bayes21.png) |
+
+# Examples
+
+You will find example configuration files to showcase the usage of different parameters in the [examples](https://github.com/MiguelMJ/MakeItPixel/tree/main/examples) folder.
